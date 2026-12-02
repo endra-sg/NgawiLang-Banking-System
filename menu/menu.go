@@ -26,7 +26,25 @@ func main() {
 		fmt.Scan(&username)
 		fmt.Print("Masukan password")
 		fmt.Scan(&password)
-
+	} else if pilihan == 2 {
+		fmt.Println("DASBOARD LOGIN TELLER")
+		fmt.Print("MASUKAN USERNAME")
+		fmt.Scan(&username)
+		fmt.Print("Masukan password")
+		fmt.Scan(&password)
+	} else if pilihan == 3 {
+		fmt.Println("DASBOARD LOGIN NASABAH")
+		fmt.Print("MASUKAN USERNAME")
+		fmt.Scan(&username)
+		fmt.Print("Masukan password")
+		fmt.Scan(&password)
+	} else if pilihan == 4 {
+		fmt.Println("FROM LOGIN REGISTRASI NASABAH")
+		fmt.Print("MASUKAN USERNAME")
+		fmt.Scan(&username)
+		fmt.Print("Masukan password")
+		fmt.Scan(&password)
+	} else {
+		fmt.Println("Terima kasih Telah menggunakan NGAWI LANG BANKING SYSTEM")
 	}
-
 }
